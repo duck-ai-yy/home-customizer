@@ -11,7 +11,7 @@ import { MATS, MAT, SLOTS, SLOT, thumb, ambient, SlotMaterial } from './material
 import { KINDS, KIND_IDS, LAYOUT, FIX, Kit, DEG } from './furniture.js';
 import { buildRoom, X, Z, PARTS } from './room.js';
 
-const PAGE = 'https://claude.ai/artifact/ECGZDrcGN3W6waPWSpxtCh'; // address of the hosted copy, used by Copy link when it runs there
+const PAGE = 'https://duck-ai-yy.github.io/home-customizer/'; // public address, used by Copy link when the page runs inside Claude
 const $ = id => document.getElementById(id), clamp = (v, a, b) => Math.min(b, Math.max(a, v)), V = (x, y, z) => new THREE.Vector3(x, y, z);
 const calm = matchMedia('(prefers-reduced-motion:reduce)').matches, touch = matchMedia('(pointer:coarse)').matches;
 const small = () => innerWidth <= 900;

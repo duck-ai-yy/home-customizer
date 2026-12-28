@@ -2,6 +2,8 @@
 
 A 3D moodboard that builds a room. Drag wood, stone, fabric and paint onto any surface, move the furniture, and pull the sun across the sky.
 
+**Open it: https://duck-ai-yy.github.io/home-customizer/**
+
 ## Run
 
 It is a static site with no build step. Serve the folder and open it:
